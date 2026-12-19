@@ -1,6 +1,6 @@
 RISC-V Out-of-Order Processor
 
-This repository contains the SystemVerilog RTL for our single-issue RV32IM processor. The processor uses explicit register renaming and out-of-order execution to keep independent instructions moving while others wait for operands or memory.
+This repository contains the SystemVerilog RTL for a single-issue RV32IM processor. The processor uses explicit register renaming and out-of-order execution to keep independent instructions moving while others wait for operands or memory.
 
 ## How the Processor Works
 
